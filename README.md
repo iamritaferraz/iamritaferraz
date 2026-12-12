@@ -1,28 +1,27 @@
-<table border="0" cellpadding="0" cellspacing="0">
+## Bio
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
   <tr>
-    <!-- Imagem Circular -->
-    <td valign="top" width="180" style="padding-right: 20px; border: none;">
-      <img src="/assets/profile.jpeg" 
-           alt="Rita, laptop and dog" 
-           width="160" 
-           height="160" 
-           style="border-radius: 50%; border: 3px solid #e1e4e8; object-fit: cover;" 
-           align="left" />
+    <!-- Bio -->
+    <td valign="top" style="border: none; padding-right: 25px;">
+      <p>Hi, I'm Rita 👋, a <strong>Senior QA Analyst</strong> based in Portugal with 10+ years of experience.</p>
+      <p>I hold a BSc in <vstrong>Information Systems Engineering and Management</strong> and I'm an <strong>ISTQB Certified Tester Foundation Level</strong> (CTFL). Currently looking for my next professional challenge.</p>
+      <p>In my last professional endeavour, I worked on <strong>Business Central</strong> apps as the sole QA most of my tenure. I previously worked 5+ years in fintech, delivering high-quality apps on <strong>iOS, Android, Web</strong>, and <strong>desktop</strong>, ensuring smooth product releases, from functional requirements to production software.</p>
+      <p>Over the past year, I've leveraged Claude to <strong>build agentic AI workflows</strong> that accelerate test analysis, edge-case discovery, and QA execution.</p>
     </td>
-    <!-- Bio e Informações -->
-    <td valign="top" style="border: none;">
-      <h2>Hi, I'm Rita 👋</h2>
-      <p><strong>Senior QA Analyst based in Portugal</strong> | 10+ years of experience</p>
-      <p>I hold a BSc in Information Systems Engineering and Management and I'm an ISTQB Certified Tester Foundation Level (CTFL). Currently looking for my next professional challenge.</p>
-      <p>In my last professional endeavour, I worked on Business Central applications as the sole QA. Previously, 5+ years in fintech, delivering high-quality iOS, Android, Web, and desktop product releases, from functional requirements to production software.</p>
-      <p>Over the past year, I've leveraged Claude to build agentic AI workflows that accelerate test analysis, edge-case discovery, and QA execution.</p>
+    <!-- circular img-->
+    <td valign="top" width="380" style="border: none; text-align: right;">
+      <img src="./assets/profile.jpeg" 
+           alt="Rita, laptop and a puppy" 
+           width="360" 
+           height="360" 
+           style="border-radius: 50%; object-fit: cover;" />
     </td>
   </tr>
 </table>
 
 ## Specializations
-- Manual and functional testing
-- Web, mobile, and API testing
+- Manual and Functional testing
+- Web, Mobile, and API testing
 - QA Engineering
 - Localization Testing
 - QA mentoring
@@ -30,9 +29,17 @@
 ## Technologies and Tools
 - **API testing:** Postman, SoapUI
 - **Management and quality workflow:** Azure DevOps, Jira, Xray, Zephyr
-- **Methodologies:** Scrum, Kanban, Waterfall
+- **UI/UX, mobile flows & usability testing:** Figma, browser DevTools
+- **Mobile Testing:** Physical devices, Device Emulators (XCode, Android Studio, TestFlight, Firebase)
+- **CI/CD & Version Control**: Git, Azure DevOps 
 
-## Connect with Me
+## Agentic QA Workflows
+- **AI-Assisted Test Design & Gap Analysis**: Requirement analysis, code coverage gap checks, prioritized & corner-case TC generation, test data preparation, repository synchronization
+- **Hybrid Test Execution & State Verification**: Manual & agent-driven API execution, pre/post database snapshot verification, selective Playwright runs
+- **Branch-Based Test Management & Release Sign-Off**: Branch-based test runs, status tracking, AC drift checks, PR approvals, ticket lifecycle closure
+- **Release Sanity Automation (Page Scripting)**: Business Central Page Scripting initiative for sanity checks and major/minor release regression
+
+## Contacts
 <p align="left">
   <a href="mailto:iamritaferraz@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" width="32" height="32" alt="Email">
