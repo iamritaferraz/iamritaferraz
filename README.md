@@ -10,7 +10,7 @@
     </td>
     <!-- circular img-->
     <td valign="top" width="380" style="border: none; text-align: right;">
-      <img src="./assets/profile.jpeg" 
+      <img src="https://raw.githubusercontent.com/iamritaferraz/ritaferraz_qa/main/assets/profile.jpeg"
            alt="Rita, laptop and a puppy" 
            width="360" 
            height="360" 
