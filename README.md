@@ -32,15 +32,18 @@
 ## Technologies and Tools
 - **Management and quality workflow:** Azure DevOps, Jira, Xray, Zephyr
 - **Mobile Testing:** Physical devices, Device emulators (XCode, Android Studio), TestFlight, Firebase
-- **API testing:** Postman, SoapUI, Swaffer
+- **API testing:** Postman, SoapUI, Swagger
+- **Test Automation (beginner):** Playwright (Typescript, YAML, JSON)
 - **UI/UX, mobile flows & usability testing:** Figma, browser DevTools
-- **CI/CD & Version Control:** Git, Azure DevOps
+- **CI/CD & Version Control:** Git, Azure DevOps, Github Actions CI
 
 ## Agentic QA Workflows
+A selection of QA workflows I designed, refined, and maintained:
 - **AI-Assisted Test Design & Gap Analysis:** Requirement analysis, code coverage gap checks, prioritized & corner-case TC generation, test data preparation, repository synchronization
 - **Hybrid Test Execution & State Verification:** Manual & agent-driven API execution, pre/post database snapshot verification, selective Playwright runs
 - **Branch-Based Test Management & Release Sign-Off:** Branch-based test runs, status tracking, AC drift checks, PR approvals, ticket lifecycle closure
 - **Release Sanity Automation (Page Scripting):** Business Central Page Scripting initiative for sanity checks and major/minor release regression
+- **QA Knowledge Base & Documentation:** Markdown-based Obsidian repository co-maintained with devs, auto-populated from PRs; owned the QA "Testing" section (test plans, executions, data, timestamps, pass/fail findings, bug reports) for full traceability.
 
 ## Contacts
 <p align="left">
