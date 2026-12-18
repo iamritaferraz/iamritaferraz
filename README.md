@@ -2,9 +2,10 @@
 <table border="0" cellpadding="0" cellspacing="0" width="100%">
   <tr>
     <!-- Bio -->
-    <td valign="top" style="border: none; padding-right: 25px;">
+    <td valign="middle" style="border: none; padding-right: 25px;">
       <p>Hi, I'm Rita 👋🏻, a <strong>Senior QA Analyst</strong> based in Portugal with 10+ years of experience.</p>
-      <p>I hold a BSc in <strong>Information Systems Engineering and Management</strong> and I'm an <strong>ISTQB Certified Tester Foundation Level</strong> (CTFL). Currently looking for my next professional challenge.</p>
+      <p>I hold a BSc in <strong>Information Systems Engineering and Management</strong> and I'm an <strong>ISTQB Certified Tester Foundation Level</strong> (CTFL).</p>
+      <p>I'm currently looking for my next professional challenge.</p>
       <p>In my last professional endeavour, I worked on <strong>Business Central</strong> apps as the sole QA most of my tenure. I previously worked 5+ years in fintech, delivering high-quality apps on <strong>iOS, Android, Web</strong>, and <strong>desktop</strong>, ensuring smooth product releases, from functional requirements to production software.</p>
       <p>Over the past year, I've used Claude to build <strong>agentic AI workflows</strong> that accelerate and assist with test activites.</p>
     </td>
@@ -21,16 +22,18 @@
 
 ## Specializations
 - Manual and Functional testing
-- Web, Mobile, and API testing
+- Web testing
+- Mobile Testing
+- API testing
 - QA Engineering
 - Localization Testing
 - QA mentoring
 
 ## Technologies and Tools
-- **API testing:** Postman, SoapUI
 - **Management and quality workflow:** Azure DevOps, Jira, Xray, Zephyr
+- **Mobile Testing:** Physical devices, Device emulators (XCode, Android Studio), TestFlight, Firebase
+- **API testing:** Postman, SoapUI, Swaffer
 - **UI/UX, mobile flows & usability testing:** Figma, browser DevTools
-- **Mobile Testing:** Physical devices, Device Emulators (XCode, Android Studio), TestFlight, Firebase
 - **CI/CD & Version Control:** Git, Azure DevOps
 
 ## Agentic QA Workflows
